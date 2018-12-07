@@ -1,8 +1,8 @@
 <ul>
 <li>
-<a href="wiki/Manual-implementation">Manual Tagging - Essentials</a>
+<a href="wiki/Recommendations">Recommendations</a>
 <ul>
-<li><a href="wiki/Add-Nosto-script">Adding the Nosto Script</a></li>
+<li><a href="wiki/Best-Seller-Siema-Fix">Best Seller Fix (Siema)</a></li>
 <li><a href="wiki/Product-Tagging">Adding the Product Tagging</a></li>
 <li><a href="wiki/Category-&amp;-Brand-tagging">Adding the Category/Brand Tagging</a></li>
 <li><a href="wiki/Cart-Tagging">Adding the Cart Tagging</a></li>
@@ -20,4 +20,22 @@
 </ul>
 </li>
 
- 
+ <ul>
+<li><a href="wiki/Recommendations">Recommendations</a>
+<ul>
+<li><a href="wiki/Best-Seller-Siema-Fix">Best Seller Fix (Siema)</a></li>
+</ul>
+</li>
+<ul>
+<li>
+<a href="wiki/Triggered-Emails">Triggered-Emails</a>
+<ul>
+<li><a href="wiki/Pop-Up">Pop-Ups</a></li>
+</ul>
+<ul>
+<li><<a href="wiki/Pop-Up">Pop-Ups</a>
+<ul>
+<li><a href="wiki/No-Coupon-&-No-Email">No Coupon & No Email</a></li>
+</ul>
+<li>
+</ul>

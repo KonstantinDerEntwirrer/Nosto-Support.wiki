@@ -11,7 +11,7 @@
 <li><a href="wiki/Pop-Up">Pop-Ups</a></li>
 </ul>
 </li>
-<li><<a href="wiki/Pop-Up">Pop-Ups</a>
+<li><a href="wiki/Pop-Up">Pop-Ups</a>
 <ul>
 <li><a href="wiki/No-Coupon-&-No-Email">No Coupon & No Email</a></li>
 </ul>
